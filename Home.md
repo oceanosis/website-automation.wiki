@@ -4,7 +4,7 @@ Welcome to the website-automation wiki!
 
 2	Create folders on repo as WebSite (Php Codes) and Development-Infrastructure (CF and Ans templates)
 
-3	Put CloudFormation templates, Ansible Scripts and WebSite on GitHub Repos
+3	Put CloudFormation templates, Bootstrap and AWS Creation Scripts and WebSite on GitHub Repos
 
 4	Create a t2.micro server for Ansible Automation in order to trigger creating infrastructure via CloudFormation
 
