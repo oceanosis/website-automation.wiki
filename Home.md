@@ -2,24 +2,20 @@ Welcome to the website-automation wiki!
 
 1	Create repository on GitHub
 
-2	Create folders on repo as WebSite (Php Codes) and Development-Infrastructure (CF and Ans templates)
+2	Create folders on repo as WebSite (Php Codes) and Development-Infrastructure 
 
-3	Put CloudFormation templates, Bootstrap and AWS Creation Scripts and WebSite on GitHub Repos
+3	Put CloudFormation templates, Bootstrap and AWS Creation Scripts, Ansible Playbooks and WebSite on GitHub Repos
 
-4	Create a t2.micro server for Ansible Automation in order to trigger creating infrastructure via CloudFormation
+4	Create a EC2 role that has the admin access for all AWS resources (Attach AdministratorAccess Policy)
 
-4.1	Create userdata script by using bash
+5	Create a t2.micro AmazonLinux server for all automations in order to trigger creating infrastructure, and use bootstrap script in repo.
 
-4.1.1	install aws-cli, pip, ansible and git apps 
+6	Give created role to EC2 before lauching.
 
-4.1.2	Git clone ansible and cloudformation folders
+7	All CloudFormation stacks will be run in the bootstrap script so that check environment details in AWS.
 
-4.4	Give necessary role to EC2 for creating environment
+5	Install apache, php5 on web-servers by triggering necessary ansible playbooks
 
-4.5	Run ansible command as required by using CloudFormation stack templates
-
-5	ınstall apache on web-servers with ansible
-
-6	git clone website and tar website and deploy on websites
+6	Deploy website on web-servers by triggering necessary ansible playbooks
 
 7	check whether website is on-line
