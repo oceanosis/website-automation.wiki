@@ -8,7 +8,7 @@ Welcome to the website-automation wiki!
 
 4	Create a EC2 role that has the admin access for all AWS resources (Attach AdministratorAccess Policy)
 
-5	Create a t2.micro AmazonLinux server for all automations in order to trigger creating infrastructure, and use bootstrap script in repo.
+5	Create a t2.micro AmazonLinux server for all automations in order to trigger creating infrastructure, and use bootstrap script in repo. (keep KeyPair, it will be also be used for automated EC2 Servers)
 
 6	Give created role to EC2 before lauching.
 
