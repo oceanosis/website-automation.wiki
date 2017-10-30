@@ -17,6 +17,7 @@ ssh-agent bash
 $ ssh-add ~/.ssh/keypair.pem 
 
 > Test: ssh -A ec2-user@IP
+
 > Test: ansible all -a "cat /etc/hostname" -u ec2-user -i hosts
 
 
