@@ -9,6 +9,7 @@
 
 ***
 > In this part, in bootscript, choose one of the automation option [ bash - bashWithExport - OnlyAnsible - python ]
+
 > Update region and AMI IDs in templates and bash scripts.
 
 # example 
