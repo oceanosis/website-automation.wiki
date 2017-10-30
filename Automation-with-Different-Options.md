@@ -17,8 +17,9 @@
 ## Ansible Prerequsites
 
 > Ssh-Agent forwarding 
-ssh-agent bash 
-$ ssh-add ~/.ssh/keypair.pem 
+
+`ssh-agent bash `
+`ssh-add ~/.ssh/keypair.pem `
 
 > Test: ssh -A ec2-user@IP
 
