@@ -12,10 +12,13 @@
 
 > Update region and AMI IDs in templates and bash scripts.
 
-> Copy Automation-Test.pem File to Automation Server
+> Ssh-Agent forwarding 
+ssh-agent bash 
+$ ssh-add ~/.ssh/keypair.pem 
 
-> ssh-agent bash
+> Test: ssh -A ec2-user@IP
+> Test: ansible all -a "cat /etc/hostname" -u ec2-user -i hosts
 
-> ssh-add ~/.ssh/Automation-Test.pem
+
 
 
