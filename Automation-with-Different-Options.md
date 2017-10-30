@@ -12,5 +12,4 @@
 
 > Update region and AMI IDs in templates and bash scripts.
 
-# example 
-All CloudFormation stacks will be run in the bootstrap script so that check environment details in AWS.
+
