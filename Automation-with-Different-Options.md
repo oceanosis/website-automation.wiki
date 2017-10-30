@@ -12,8 +12,8 @@
 
 > Update region and AMI IDs in templates and bash scripts.
 
-Copy Automation-Test.pem File to Automation Server
-ssh-agent bash
-ssh-add ~/.ssh/Automation-Test.pem
+* Copy Automation-Test.pem File to Automation Server
+* ssh-agent bash
+* ssh-add ~/.ssh/Automation-Test.pem
 
 
