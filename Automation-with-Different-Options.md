@@ -22,6 +22,8 @@
 
 `ssh-add ~/.ssh/keypair.pem `
 
+> https://aws.amazon.com/blogs/apn/getting-started-with-ansible-and-dynamic-amazon-ec2-inventory-management/
+
 > Test: ssh -A ec2-user@IP
 
 > Test: ansible all -a "cat /etc/hostname" -u ec2-user -i hosts
