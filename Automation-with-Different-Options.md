@@ -6,29 +6,19 @@
 4. Create a EC2 role that has the admin access for all AWS resources (Attach AdministratorAccess Policy)
 5. Create a t2.micro AmazonLinux server (AutomationServer) for all automations in order to trigger creating infrastructure, and use bootstrap script in repo. (keep KeyPair, it will be also be used for automated EC2 Servers)
 6. Give created role to EC2 before lauching and add bootscript.sh to UserData
-7. Launch Automation Server 
+7. Put Pem file to S3 folder ( When automation is over, go delete it. )
+8. Launch Automation Server with bootscript.sh
 
-> In this part, in bootscript, choose one of the automation option [ bash - bashWithExport - OnlyAnsible - python ]
+> In this part, in bootscript, choose one of the automation option [ Bash/Ansible - bashWithExport/Ansible - OnlyAnsible - Python/Boto3 ]
 
 > Update region and AMI IDs in templates and bash scripts.
 
 ***
 
-## Ansible Prerequsites
+## Result
+> All infrastructure plus service installation plus deployments are done while automation server is launching...
 
-> Ssh-Agent forwarding 
 
-`ssh-agent bash `
-
-`ssh-add ~/.ssh/keypair.pem `
-
-> https://aws.amazon.com/blogs/apn/getting-started-with-ansible-and-dynamic-amazon-ec2-inventory-management/
-
-> Test: ssh -A ec2-user@IP
-
-> Test: ansible all -a "cat /etc/hostname" -u ec2-user -i hosts
-
-> Run Ansible-Playbook 
 
 
 
